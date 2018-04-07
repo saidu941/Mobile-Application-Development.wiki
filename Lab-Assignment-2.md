@@ -6,4 +6,4 @@
 
 #### We then proceed to implement the login using OAuthentication via google or facebook
 
-#### When the user clicks on register page, the application is directed to the page where the user is asked to #### fill his information needed to be register
+#### When the user clicks on register page, the application is directed to the page where the user is asked to fill his information needed to be register
