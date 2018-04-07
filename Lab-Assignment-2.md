@@ -2,7 +2,7 @@
 ### The aim of the assignment is to build an application where we build/design this application in a way that the user can login or register through his existing Google or Facebook account
 
 # Objective:
-### We create a login page and also a registration page for the new user while signing up
+#### We create a login page and also a registration page for the new user while signing up
 
 ### We then proceed to implement the login using OAuthentication via google or facebook
 
