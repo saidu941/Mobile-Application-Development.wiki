@@ -1,4 +1,4 @@
-# Lab Assignment 5
+# Simple Contact Application
 
 ## SQLite is an opensource SQL database that stores data to a text file on a device.Android comes in with built-in SQLite database implementation.This exercise will help the programmers with implementing CRUD operations using SQLite and Firebase kind of databases
 
@@ -13,7 +13,7 @@
 
 
 
-
+# FireBase Database Application
 ## Open the use case FirebaseApp provided in source code and implementing the following features in the UI Log out Delete feature
 
 ![](https://github.com/saidu941/Mobile-Application-Development/blob/master/ICP%205/Documentation/saidu%2022.png)
